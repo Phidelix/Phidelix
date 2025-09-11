@@ -7,7 +7,7 @@
 
   <p>
     <a href="https://github.com/Phidelix"><img alt="GitHub followers" src="https://img.shields.io/github/followers/Phidelix?label=Followers&style=social"></a>
-    <a href="https://www.linkedin.com/in/phidelix"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-blue"></a>
+    <a href="https://www.linkedin.com/in/phidelix-abdulai-999a6a166/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-blue"></a>
     <a href="mailto:phidelix.abdulai@example.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-red"></a>
   </p>
 </div>
