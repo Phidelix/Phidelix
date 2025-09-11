@@ -97,8 +97,8 @@
   <p>
     <strong>GitHub:</strong> <a href="https://github.com/Phidelix">Phidelix</a><br/>
     <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/phidelix-abdulai-999a6a166/">/in/phidelix</a><br/>
-    <strong>Email:</strong> <a href="mailto:phidelix.abdulai@example.com">phidelix.abdulai@example.com</a><br/>
-    <strong>Twitter/X:</strong> <a href="https://twitter.com/phidelix">@phidelix</a>
+    <strong>Email:</strong> <a href="mailto:phidelix.abdulai@example.com">abdulaiphidelix@gmail.com</a><br/>
+    <strong>Twitter/X:</strong> <a href="https://twitter.com/phidelixai">@phidelix</a>
   </p>
 </section>
 
